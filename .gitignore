@@ -1,0 +1,9 @@
+venv/
+.env
+models/
+__pycache__/
+*.wav
+*.onnx
+*.bin
+*.so
+build/
